@@ -4,6 +4,37 @@ Profi University elektron kutubxonasining frontend qismi — `kutubxona.profiuni
 
 **Stek:** Next.js 16 (App Router, Cache Components) · React 19 · TypeScript · Tailwind CSS v4 · Lucide Icons
 
+## Skrinshotlar
+
+### Bosh sahifa
+![Bosh sahifa](docs/screenshots/01-home.png)
+![Ommabop kitoblar va kategoriyalar](docs/screenshots/02-home-sections.png)
+
+### Katalog — filtrlar va real-vaqt qidiruv
+![Katalog](docs/screenshots/03-catalog.png)
+
+### Kitob sahifasi
+![Kitob sahifasi](docs/screenshots/04-book.png)
+
+### Web Reader — sepia rejimi va mundarija
+![Reader: sepia](docs/screenshots/05-reader-sepia.png)
+
+### Web Reader — tungi rejim va sozlamalar
+![Reader: tungi rejim](docs/screenshots/06-reader-dark-settings.png)
+
+### Tungi rejim (Dark mode)
+![Dark mode](docs/screenshots/07-dark-mode.png)
+
+### Mobil ko'rinish
+
+<p>
+  <img src="docs/screenshots/08-mobile-home.png" width="260" alt="Mobil: bosh sahifa" />
+  &nbsp;
+  <img src="docs/screenshots/09-mobile-filters.png" width="260" alt="Mobil: filtrlar" />
+  &nbsp;
+  <img src="docs/screenshots/10-mobile-reader.png" width="260" alt="Mobil: Reader" />
+</p>
+
 ## Ishga tushirish
 
 ```bash

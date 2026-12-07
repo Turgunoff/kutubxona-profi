@@ -124,6 +124,7 @@ export default async function HomePage() {
             eyebrow="Talabalar tanlovi"
             title="Ommabop kitoblar"
             href="/books?sort=popular"
+            reserveArrows
           />
           <BookCarousel books={popular} categoryNames={categoryNames} label="Ommabop kitoblar" />
         </section>

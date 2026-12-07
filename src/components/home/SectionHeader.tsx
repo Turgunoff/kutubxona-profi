@@ -8,6 +8,7 @@ export function SectionHeader({
   href,
   linkLabel = "Barchasi",
   id,
+  reserveArrows = false,
 }: {
   eyebrow?: string;
   title: string;
@@ -15,6 +16,8 @@ export function SectionHeader({
   href?: string;
   linkLabel?: string;
   id?: string;
+  /** Karusel strelkalari uchun o'ngda joy qoldirish (desktop). */
+  reserveArrows?: boolean;
 }) {
   return (
     <div className="mb-6 flex items-end justify-between gap-4 sm:mb-8">
@@ -32,7 +35,7 @@ export function SectionHeader({
       {href && (
         <Link
           href={href}
-          className="group inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-brand-700 hover:text-brand-900 md:mr-24 dark:text-brand-300 dark:hover:text-brand-100"
+          className={`group inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-brand-700 hover:text-brand-900 dark:text-brand-300 dark:hover:text-brand-100 ${reserveArrows ? "md:mr-24" : ""}`}
         >
           {linkLabel}
           <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" aria-hidden />
